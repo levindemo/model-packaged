@@ -1,0 +1,5 @@
+transformers
+flask
+fastapi
+uvicorn
+pydantic
